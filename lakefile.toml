@@ -1,0 +1,52 @@
+name = "NeoMathlib"
+version = "0.1.0"
+fixedToolchain = true
+defaultTargets = ["NeoMathlib"]
+
+[leanOptions]
+# These are the semantic build options used by Mathlib 4.32.0.
+pp.unicode.fun = true
+autoImplicit = false
+maxSynthPendingDepth = 3
+
+# Exact revisions from the Mathlib 4.32.0 release manifest.
+[[require]]
+name = "batteries"
+git = "https://github.com/leanprover-community/batteries"
+rev = "023ce7d62a0531e22a5331e20b587817a80d49ff"
+
+[[require]]
+name = "Qq"
+git = "https://github.com/leanprover-community/quote4"
+rev = "38d591e778f100aec9762bb582f9c7f55f50e9dc"
+
+[[require]]
+name = "aesop"
+git = "https://github.com/leanprover-community/aesop"
+rev = "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3"
+
+[[require]]
+name = "proofwidgets"
+git = "https://github.com/leanprover-community/ProofWidgets4"
+rev = "6e311e2a844da9b2cc3971187df2fe0066947b93"
+
+[[require]]
+name = "importGraph"
+git = "https://github.com/leanprover-community/import-graph"
+rev = "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12"
+
+[[require]]
+name = "LeanSearchClient"
+git = "https://github.com/leanprover-community/LeanSearchClient"
+rev = "c5d5b8fe6e5158def25cd28eb94e4141ad97c843"
+
+[[require]]
+name = "plausible"
+git = "https://github.com/leanprover-community/plausible"
+rev = "e12c1910fe855cbfc38803cd4e55543906d5fa62"
+
+[[lean_lib]]
+name = "Mathlib"
+
+[[lean_lib]]
+name = "NeoMathlib"
